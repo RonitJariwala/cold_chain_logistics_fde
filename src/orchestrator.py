@@ -10,6 +10,7 @@ from langgraph.graph.message import add_messages
 from langgraph.prebuilt import ToolNode, tools_condition
 from langgraph.checkpoint.memory import MemorySaver
 from langchain_ollama import ChatOllama
+
 # ==========================================
 # 1. SETUP & PATH RESOLUTION
 # ==========================================
